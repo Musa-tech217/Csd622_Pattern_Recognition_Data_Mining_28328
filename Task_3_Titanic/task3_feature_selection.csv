@@ -1,0 +1,11 @@
+MI Rank,MI Feature,Mutual Information,RF Rank,RF Feature,Random Forest Importance
+1,Title,0.1824,1,Sex,0.1908
+2,Fare,0.1619,2,Age,0.18
+3,Sex,0.1583,3,FarePerPerson,0.1652
+4,FarePerPerson,0.1058,4,Fare,0.1529
+5,CabinKnown,0.0814,5,Title,0.1034
+6,Pclass,0.0634,6,CabinKnown,0.045
+7,FamilySize,0.0489,7,FamilySize,0.0432
+8,Parch,0.0438,8,Pclass,0.0411
+9,Embarked,0.0261,9,SibSp,0.0307
+10,Age,0.0251,10,Embarked,0.0282

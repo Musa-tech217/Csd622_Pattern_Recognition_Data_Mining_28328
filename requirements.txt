@@ -1,0 +1,32 @@
+
+# CSD622: Pattern Recognition and Data Mining
+# Coursework Project — Python Dependencies
+# Purpose:
+# This file lists the Python libraries required to run the coursework notebook and reproduce the data analysis, machine learning experiments, visualisations, and association-rule mining tasks. Packages include tools for:
+# - Data manipulation and analysis
+# - Statistical computing and scientific calculations
+# - Data visualisation
+# - Machine learning and model evaluation
+# - Jupyter Notebook execution
+# - Excel dataset processing
+# - FP-Growth and association-rule mining
+#
+# Installation:
+# Run the following command in your Python environment:
+# pip install -r requirements.txt
+#
+# To record the exact installed package versions:
+# pip freeze > requirements.txt
+# ============================================================
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+ipykernel
+openpyxl
+mlxtend
+ 

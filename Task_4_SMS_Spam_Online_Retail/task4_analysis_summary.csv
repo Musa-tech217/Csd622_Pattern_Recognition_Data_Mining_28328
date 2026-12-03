@@ -1,0 +1,13 @@
+Item,Value
+SMS Dataset Records,5572.0
+SMS Ham Messages,4825.0
+SMS Spam Messages,747.0
+Online Retail Records After Cleaning,1042727.0
+Number of Invoices,40301.0
+Number of Products,5469.0
+Basket Matrix Rows,40301.0
+Basket Matrix Columns,5469.0
+FP-Growth Minimum Support,0.02
+Association Rules Confidence Threshold,0.6
+Association Rules Lift Threshold,1.5
+Number of Top Rules Saved,10.0

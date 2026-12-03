@@ -1,0 +1,12 @@
+Metric,Value
+Default Test AUC-ROC,0.8296442687747037
+Optimized Test AUC-ROC,0.8391304347826087
+AUC-ROC Improvement,0.009486166007905084
+Best Cross-Validation AUC-ROC,0.8914478378349852
+RandomizedSearchCV Iterations,50.0
+n_estimators,800
+max_depth,15
+min_samples_split,5
+min_samples_leaf,2
+max_features,sqrt
+bootstrap,True
